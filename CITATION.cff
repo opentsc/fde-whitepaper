@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this whitepaper, please cite the original author and the authorized editor and translator."
+title: "FDE 白皮书"
+authors:
+  - name: "cat9999aaa"
+    website: "https://github.com/cat9999aaa"
+  - given-names: "Roland"
+    family-names: "Wayne"
+    website: "https://github.com/ozrwayne"
+    affiliation: "Professional editing, Chinese polishing, and translation"
+license: "CC-BY-SA-4.0"
+url: "https://github.com/opentsc/fde-whitepaper"
+keywords:
+  - FDE
+  - Forward Deployed Engineer
+  - enterprise AI deployment
+  - field delivery
